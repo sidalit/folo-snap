@@ -1,6 +1,6 @@
 name: folo
 base: core26
-version: '1.17.0'
+version: '1.19.0'
 title: Folo
 icon: snap/gui/folo.png
 summary: AI RSS reader for feeds, newsletters, podcasts and social media
