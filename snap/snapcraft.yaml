@@ -5,14 +5,23 @@ title: Folo
 icon: snap/gui/folo.png
 summary: AI RSS reader for feeds, newsletters, podcasts and social media
 description: |
-  Follow websites, blogs, newsletters, podcasts, videos and social media in
-  one timeline. Folo organizes subscriptions into views for articles,
+  Folo brings websites, blogs, newsletters, podcasts, videos and social media
+  into one timeline. It organizes subscriptions into views for articles,
   pictures, videos, audio and notifications, and adds AI summaries,
-  translation and search. Feeds sync with your Folo account through the
-  hosted Folo service.
+  translation and search.
 
-  Sign in through your browser and allow it to reopen Folo. Updates are
-  managed by snapd.
+  **Requirements**
+
+  You need a Folo account, which syncs your feeds.
+
+  **Getting started**
+
+  Open Folo from your application menu, sign in through your browser and allow
+  it to reopen Folo.
+
+  **Access**
+
+  Folo can open files in your home directory.
 license: AGPL-3.0-only
 grade: stable
 confinement: strict
